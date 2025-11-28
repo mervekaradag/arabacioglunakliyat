@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Teşekkürler - Arabacıoğlu Nakliyat">
+    <title>Teşekkürler - Arabacıoğlu Nakliyat</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .thank-you-section {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .thank-you-card {
+            background: white;
+            border-radius: 20px;
+            padding: 60px 40px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .success-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            animation: scaleIn 0.5s ease-out 0.2s both;
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(0);
+            }
+            to {
+                transform: scale(1);
+            }
+        }
+
+        .success-icon i {
+            color: white;
+            font-size: 50px;
+        }
+
+        .thank-you-card h1 {
+            color: #2d3748;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .thank-you-card p {
+            color: #718096;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .info-box {
+            background: #f7fafc;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .info-box h3 {
+            color: #2d3748;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .info-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: left;
+        }
+
+        .info-box ul li {
+            color: #4a5568;
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .info-box ul li i {
+            color: #667eea;
+            margin-right: 12px;
+            width: 20px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .btn-home {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-home:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #667eea;
+            padding: 15px 35px;
+            border: 2px solid #667eea;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-secondary:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .contact-urgent {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px dashed #e2e8f0;
+        }
+
+        .contact-urgent p {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .phone-link {
+            color: #667eea;
+            font-size: 24px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: color 0.3s ease;
+        }
+
+        .phone-link:hover {
+            color: #764ba2;
+        }
+
+        @media (max-width: 768px) {
+            .thank-you-card {
+                padding: 40px 25px;
+            }
+
+            .thank-you-card h1 {
+                font-size: 28px;
+            }
+
+            .button-group {
+                flex-direction: column;
+            }
+
+            .btn-home, .btn-secondary {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container" style="height: 100px;">
+            <div class="nav-wrapper" style="padding-top: 20px;">
+                <div class="logo">
+                    <img src="/images/arabacioglunakliyat.png" alt="Arabacıoğlu Nakliyat Logo - Gebze Nakliye Firması - Gebze nakliye firmaları - gebze nakliye şirketleri" style="width: 110px; height: auto;">
+                    <span style="font-size: 30px; text-align: start;">ARABACIOĞLU NAKLİYAT</span>
+                </div>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+                    <li><a href="hizmetlerimiz.html" class="nav-link">Hizmetlerimiz</a></li>
+                    <li><a href="hakkimizda.html" class="nav-link">Hakkımızda</a></li>
+                    <li><a href="iletisim.html" class="nav-link">İletişim</a></li>
+                </ul>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Thank You Section -->
+    <section class="thank-you-section">
+        <div class="thank-you-card">
+            <div class="success-icon">
+                <i class="fas fa-check"></i>
+            </div>
+
+            <h1>Teşekkür Ederiz!</h1>
+            <p>Teklif talebiniz başarıyla alındı. En kısa sürede sizinle iletişime geçeceğiz.</p>
+
+            <div class="info-box">
+                <h3>Sonraki Adımlar</h3>
+                <ul>
+                    <li>
+                        <i class="fas fa-envelope-open-text"></i>
+                        Talebiniz inceleniyor
+                    </li>
+                    <li>
+                        <i class="fas fa-calculator"></i>
+                        Size özel fiyat teklifi hazırlanacak
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        24 saat içinde sizinle iletişime geçilecek
+                    </li>
+                    <li>
+                        <i class="fas fa-handshake"></i>
+                        Detaylar hakkında görüşülecek
+                    </li>
+                </ul>
+            </div>
+
+            <div class="button-group">
+                <a href="index.html" class="btn-home">
+                    <i class="fas fa-home"></i>
+                    Ana Sayfaya Dön
+                </a>
+                <a href="hizmetlerimiz.html" class="btn-secondary">
+                    <i class="fas fa-truck"></i>
+                    Hizmetlerimiz
+                </a>
+            </div>
+
+            <div class="contact-urgent">
+                <p><strong>Acil durumlar için:</strong></p>
+                <a href="tel:+905357631536" class="phone-link">
+                    <i class="fas fa-phone-alt"></i>
+                    +90 (535) 763 15 36
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Arabacıoğlu Nakliyat</h3>
+                    <p>Güvenilir ve profesyonel nakliye hizmetleri ile 30 yıldır yanınızdayız.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Hızlı Linkler</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="hizmetlerimiz.html">Hizmetlerimiz</a></li>
+                        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                        <li><a href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Hizmetlerimiz</h4>
+                    <ul class="footer-links">
+                        <li><a href="hizmetlerimiz.html">Şehirlerarası Nakliye</a></li>
+                        <li><a href="hizmetlerimiz.html">Ağır Yük Taşımacılığı</a></li>
+                        <li><a href="hizmetlerimiz.html">Proje Taşımacılığı</a></li>
+                        <li><a href="hizmetlerimiz.html">Parsiyel Taşıma</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>İletişim</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Barış Mahallesi 1805. Sokak No:6 Gebze/Kocaeli</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+90 (535) 763 15 36</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@arabacıoğlunakliyat.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Arabacıoğlu Nakliyat. Gebze Nakliye Firmaları Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

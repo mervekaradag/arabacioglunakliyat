@@ -1,0 +1,34 @@
+# Arabacıoğlu Nakliyat - robots.txt
+
+# Tüm botlara izin ver
+User-agent: *
+Allow: /
+
+# Özel klasörler
+Allow: /images/
+Allow: /css/
+Allow: /js/
+
+# İzin verilmeyen alanlar
+Disallow: /tesekkurler.html
+Disallow: /form-handler.php
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap konumu
+Sitemap: https://www.arabacıoğlunakliyat.com/sitemap.xml
+
+# Google Bot için özel ayarlar
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Bing Bot için özel ayarlar
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+# Yandex Bot için özel ayarlar
+User-agent: Yandex
+Allow: /
+Crawl-delay: 0
